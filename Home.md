@@ -6,7 +6,7 @@
 
 Here is my text.
 
-![](http://www.w3.org/2000/svg)
+![Image of a lightning bolt](https://raw.githubusercontent.com/BruceLynnn/TechnicalWriterTest/bc4c889a2e97ed24348acd561703011e6a908085/energy-efficient.svg)
 
 |col1|col2|col3|
 ---|---|---
