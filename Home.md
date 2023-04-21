@@ -6,6 +6,8 @@ Here is my text.
 ---|---|---
 |col1 text|col2 text|col3 text|
 
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
 ## Heading 2
 
 ### Heading 3
